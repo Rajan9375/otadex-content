@@ -1,0 +1,15 @@
+{
+  "titles": [
+    {
+      "id": "rezero-wn",
+      "title": "Re:Zero",
+      "type": "web_novel",
+      "altNames": ["Starting Life in Another World"],
+      "description": "Subaru is pulled into another world, where dying sends him back in time.",
+      "cover": ""
+    }
+  ],
+  "news": [
+    { "title": "OtaDex is online", "date": "27 Dec 2026", "text": "New titles can now appear without an app update." }
+  ]
+}
