@@ -8,7 +8,7 @@
       "description": "Subaru is pulled into another world, where dying sends him back in time.",
       "cover": "covers/rezero.jpg",
       "parts": [
-        { "name": "Arc 1", "subtitle": "", "about": "", "cards/arc_card.jpg": "", "icon": "", "chapters": [] },
+        { "name": "Arc 1", "subtitle": "", "about": "", "cards/arc_card.jpg": "", "cards/arc_card.jpg": "", "chapters": [] },
         { "name": "Arc 2", "subtitle": "", "about": "", "image": "", "icon": "", "chapters": [] },
         { "name": "Arc 3", "subtitle": "", "about": "", "image": "", "icon": "", "chapters": [] },
         { "name": "Arc 4", "subtitle": "", "about": "", "image": "", "icon": "", "chapters": [] },
