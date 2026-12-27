@@ -9,7 +9,7 @@
       "cover": "covers/rezero.jpg",
       "parts": [
         { "name": "Arc 1", "subtitle": "Waste Heat of the Beginning", "about": "", "image": "cards/arc_card.jpg", "chapters": [
-          { "title": "Prologue", "file": "chapters/arc-1/chapter-1.txt" }
+          { "title": "Prologue", "file": "chapters/arc-1/prologue.txt" }
         ] },
         { "name": "Arc 2", "subtitle": "", "about": "", "image": "", "chapters": [] },
         { "name": "Arc 3", "subtitle": "", "about": "", "image": "", "chapters": [] },
