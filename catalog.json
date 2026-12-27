@@ -9,7 +9,7 @@
       "cover": "covers/rezero.jpg",
       "parts": [
         { "name": "Arc 1", "subtitle": "", "about": "", "image": "cards/arc_card.jpg", "chapters": [
-          { "title": "Chapter 1", "file": "chapters/arc1-ch1.txt" }
+          { "title": "Chapter 1", "file": "chapters/arc-1/chapter-1.txt" }
         ] },
         { "name": "Arc 2", "subtitle": "", "about": "", "image": "", "chapters": [] },
         { "name": "Arc 3", "subtitle": "", "about": "", "image": "", "chapters": [] },
