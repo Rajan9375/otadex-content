@@ -1,0 +1,14 @@
+{
+  "rezero-wn": [
+    {"name": "Arc 1", "show": "yes", "subtitle": "The Tumultuous First Day", "about": "", "color": "", "image": "cards/arc_card.jpg", "header": "headers/arc-1.jpg"},
+    {"name": "Arc 2", "show": "yes", "subtitle": "", "about": "", "color": "#A8324A", "image": "", "header": ""},
+    {"name": "Arc 3", "show": "yes", "subtitle": "", "about": "", "color": "#1F6F5C", "image": "", "header": ""},
+    {"name": "Arc 4", "show": "yes", "subtitle": "", "about": "", "color": "#2F5FB3", "image": "", "header": ""},
+    {"name": "Arc 5", "show": "yes", "subtitle": "", "about": "", "color": "#A8521F", "image": "", "header": ""},
+    {"name": "Arc 6", "show": "yes", "subtitle": "", "about": "", "color": "#146C78", "image": "", "header": ""},
+    {"name": "Arc 7", "show": "yes", "subtitle": "", "about": "", "color": "#7A1F3D", "image": "", "header": ""},
+    {"name": "Arc 8", "show": "yes", "subtitle": "", "about": "", "color": "#24356B", "image": "", "header": ""},
+    {"name": "Arc 9", "show": "yes", "subtitle": "", "about": "", "color": "#7A4A2B", "image": "", "header": ""},
+    {"name": "Arc 10", "show": "yes", "subtitle": "", "about": "", "color": "#475569", "image": "", "header": ""}
+  ]
+}
