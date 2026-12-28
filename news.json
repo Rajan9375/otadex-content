@@ -10,6 +10,8 @@
 
       "images": ["", ""],
 
+      "pictures": { "spotlight": "", "arcs": "", "tiles": "" },
+
       "comments": "yes",
 
       "poll": {
