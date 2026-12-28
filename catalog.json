@@ -15,14 +15,13 @@
         ] },
         { "name": "Arc 2", "subtitle": "", "about": "", "color": "#A8324A", "image": "", "header": "", "chapters": [] },
         { "name": "Arc 3", "subtitle": "", "about": "", "color": "#1F6F5C", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 4", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 5", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 6", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 7", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 8", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 9", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 10", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] },
-        { "name": "Arc 11", "subtitle": "", "about": "", "color": "", "image": "", "header": "", "chapters": [] }
+        { "name": "Arc 4", "subtitle": "", "about": "", "color": "#2F5FB3", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 5", "subtitle": "", "about": "", "color": "#A8521F", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 6", "subtitle": "", "about": "", "color": "#146C78", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 7", "subtitle": "", "about": "", "color": "#7A1F3D", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 8", "subtitle": "", "about": "", "color": "#24356B", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 9", "subtitle": "", "about": "", "color": "#7A4A2B", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 10", "subtitle": "", "about": "", "color": "#8A6A14", "image": "", "header": "", "chapters": [] }
       ]
     }
   ],
