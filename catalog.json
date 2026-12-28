@@ -28,3 +28,34 @@
     { "title": "OtaDex is online", "date": "27 Dec 2026", "text": "New titles can now appear without an app update." }
   ]
 }
+
+{
+  "titles": [
+    {
+      "id": "rezero-wn",
+      "title": "Re:Zero",
+      "type": "web_novel",
+      "altNames": ["Re:Zero kara Hajimeru Isekai Seikatsu", "Starting Life in Another World"],
+      "description": "Subaru is pulled into another world, where dying sends him back in time.",
+      "cover": "covers/rezero-v3.jpg",
+      "parts": [
+        { "name": "Arc 1", "subtitle": "Waste Heat of the Beginning", "about": "", "image": "cards/arc_card.jpg", "header": "headers/arc1.jpg", "chapters": [
+          { "title": "Prologue", "file": "chapters/arc-1/prologue.txt" }
+        ] },
+        { "name": "Arc 2", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 3", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 4", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 5", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 6", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 7", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 8", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 9", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 10", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] },
+        { "name": "Arc 11", "subtitle": "", "about": "", "image": "", "header": "", "chapters": [] }
+      ]
+    }
+  ],
+  "news": [
+    { "title": "OtaDex is online", "date": "27 Dec 2026", "text": "New titles can now appear without an app update." }
+  ]
+}
