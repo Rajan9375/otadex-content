@@ -6,11 +6,11 @@
       "title": "Which button style do you like?",
       "date": "28 Dec 2026",
       "text": "Vote below.",
-      "images": [],
+      "images": ["covers/rezero.jpg", "headers/arc-1.jpg", "cards/arc_card.jpg"],
       "comments": "yes",
       "poll": {
         "posted": "2026-12-28 14:00",
-        "resultsAfterHours": 0,
+        "resultsAfterHours": 10,
         "showCount": "yes",
         "options": [
           { "text": "Picture on the side", "image": "cards/arc_card.jpg" },
@@ -26,7 +26,7 @@
       "date": "28 Dec 2026",
       "text": "",
       "images": [],
-      "comments": "no",
+      "comments": "yes",
       "quiz": {
         "answer": 2,
         "options": [
