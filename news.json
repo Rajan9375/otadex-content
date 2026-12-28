@@ -14,7 +14,7 @@
         "showCount": "yes",
         "options": [
           { "text": "Picture on the side", "image": "cards/arc_card.jpg" },
-          { "text": "Full picture", "image": "headers/arc-1.jpg", "full": "yes" },
+          { "text": "Full picture", "image": "headers/arc-1.jpg", "full": "no" },
           { "text": "Text only" }
         ]
       }
