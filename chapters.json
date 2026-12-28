@@ -23,7 +23,8 @@
       {"title": "Chapter 19", "show": "yes", "file": "chapters/arc-1/chapter-19.txt"},
       {"title": "Chapter 20", "show": "yes", "file": "chapters/arc-1/chapter-20.txt"},
       {"title": "Chapter 21", "show": "yes", "file": "chapters/arc-1/chapter-21.txt"},
-      {"title": "Chapter 22", "show": "yes", "file": "chapters/arc-1/chapter-22.txt"}
+      {"title": "Chapter 22", "show": "yes", "file": "chapters/arc-1/chapter-22.txt"},
+      {"title": "Interlude", "show": "yes", "file": "chapters/arc-1/interlude.txt"}
     ],
     "Arc 2": [],
     "Arc 3": [],
