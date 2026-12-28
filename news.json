@@ -2,7 +2,7 @@
   "news": [
     {
       "id": "sample-poll",
-      "show": "no",
+      "show": "yes",
       "title": "Which button style do you like?",
       "date": "28 Dec 2026",
       "text": "Vote below.",
@@ -21,7 +21,7 @@
     },
     {
       "id": "sample-quiz",
-      "show": "no",
+      "show": "yes",
       "title": "What sends Subaru back in time?",
       "date": "28 Dec 2026",
       "text": "",
