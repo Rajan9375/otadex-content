@@ -1,11 +1,49 @@
 {
   "news": [
     {
+      "id": "sample-poll",
+      "show": "no",
+      "title": "Which button style do you like?",
+      "date": "28 Dec 2026",
+      "text": "Vote below.",
+      "images": [],
+      "comments": "yes",
+      "poll": {
+        "posted": "2026-12-28 14:00",
+        "resultsAfterHours": 0,
+        "showCount": "yes",
+        "options": [
+          { "text": "Picture on the side", "image": "cards/arc_card.jpg" },
+          { "text": "Full picture", "image": "headers/arc-1.jpg", "full": "yes" },
+          { "text": "Text only" }
+        ]
+      }
+    },
+    {
+      "id": "sample-quiz",
+      "show": "no",
+      "title": "What sends Subaru back in time?",
+      "date": "28 Dec 2026",
+      "text": "",
+      "images": [],
+      "comments": "yes",
+      "quiz": {
+        "answer": 2,
+        "options": [
+          { "text": "Sleeping" },
+          { "text": "Dying" },
+          { "text": "Reading" }
+        ]
+      }
+    },
+    {
+      "id": "online",
+      "show": "yes",
       "title": "OtaDex is online",
       "date": "27 Dec 2026",
       "text": "New titles can now appear without an app update.",
       "images": [],
-      "show": "yes"
+      "comments": "no"
     }
   ]
 }
