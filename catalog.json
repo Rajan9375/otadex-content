@@ -6,7 +6,7 @@
       "type": "web_novel",
       "altNames": ["Re:Zero kara Hajimeru Isekai Seikatsu", "Starting Life in Another World"],
       "description": "Subaru is pulled into another world, where dying sends him back in time.",
-      "cover": "covers/rezero.png",
+      "cover": "covers/rezero.jpg",
       "parts": [
         { "name": "Arc 1", "subtitle": "The Tumultuous First Day", "about": "", "image": "cards/arc_card.jpg", "header": "headers/arc1.jpg", "chapters": [
           { "title": "Prologue", "file": "chapters/arc-1/prologue.txt" },
