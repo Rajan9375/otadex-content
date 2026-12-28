@@ -8,7 +8,7 @@
       "description": "Subaru is pulled into another world, where dying sends him back in time.",
       "cover": "covers/rezero.jpg",
       "parts": [
-        { "name": "Arc 1", "subtitle": "The Tumultuous First Day", "about": "", "image": "cards/arc_card.jpg", "header": "headers/arc1.jpg", "chapters": [
+        { "name": "Arc 1", "subtitle": "The Tumultuous First Day", "about": "", "image": "cards/arc_card.jpg", "header": "headers/arc-1.jpg", "chapters": [
           { "title": "Prologue", "file": "chapters/arc-1/prologue.txt" },
           { "title": "Chapter 1", "file": "chapters/arc-1/chapter-1.txt" }
         ] },
