@@ -39,7 +39,7 @@
     },
     {
       "id": "sample-quiz",
-      "show": "no",
+      "show": "yes",
       "title": "What sends Subaru back in time?",
       "date": "28 Dec 2026",
       "text": "",
