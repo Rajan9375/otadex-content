@@ -1,8 +1,25 @@
 {
   "titles": [
-    {"id": "rezero-wn", "show": "yes", "title": "Re:Zero", "type": "web_novel", "color": "#6650C4", "altNames": ["Re:Zero kara Hajimeru Isekai Seikatsu", "Starting Life in Another World"], "description": "Subaru is pulled into another world, where dying sends him back in time.", "cover": "covers/rezero.jpg"}
+    {
+      "id": "rezero-wn",
+      "show": "yes",
+      "title": "Re:Zero",
+      "type": "web_novel",
+      "color": "#6650C4",
+      "altNames": [
+        "Re:Zero kara Hajimeru Isekai Seikatsu",
+        "Starting Life in Another World"
+      ],
+      "description": "Subaru is pulled into another world, where dying sends him back in time.",
+      "cover": "covers/rezero.jpg",
+      "coverOpacity": "40"
+    }
   ],
   "news": [
-    {"title": "OtaDex is online", "date": "27 Dec 2026", "text": "New titles can now appear without an app update."}
+    {
+      "title": "OtaDex is online",
+      "date": "27 Dec 2026",
+      "text": "New titles can now appear without an app update."
+    }
   ]
 }
