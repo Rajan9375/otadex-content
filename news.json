@@ -23,7 +23,8 @@
         "options": [
           {
             "text": "Picture on the side",
-            "image": "cards/arc_card.jpg"
+            "image": "cards/arc_card.jpg",
+            "icon": "B"
           },
           {
             "text": "Full picture",
