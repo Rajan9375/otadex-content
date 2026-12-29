@@ -32,7 +32,8 @@
             "full": "yes"
           },
           {
-            "text": "No"
+            "text": "No",
+            "extraVotes": "2"
           }
         ]
       }
