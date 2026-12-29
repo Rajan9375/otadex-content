@@ -36,7 +36,8 @@
             "extraVotes": "2"
           }
         ]
-      }
+      },
+      "dateBg": "#E53935"
     },
     {
       "id": "sample-quiz",
