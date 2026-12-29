@@ -1,15 +1,6 @@
 {
   "news": [
     {
-      "id": "news-1798501256846",
-      "title": "I am good",
-      "date": "29 Dec 2026",
-      "text": "ok",
-      "images": [],
-      "show": "yes",
-      "comments": "yes"
-    },
-    {
       "id": "sample-poll",
       "show": "yes",
       "title": "Which button style do you like?",
