@@ -13,7 +13,8 @@
       "pictures": {
         "spotlight": "",
         "arcs": "",
-        "tiles": ""
+        "tiles": "",
+        "aurora_ribbonFrame": "1.12,-1.000,1.000"
       },
       "comments": "yes",
       "poll": {
