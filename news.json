@@ -14,7 +14,12 @@
         "spotlight": "",
         "arcs": "",
         "tiles": "",
-        "aurora_ribbonFrame": "1.12,-1.000,1.000"
+        "aurora_ribbonFrame": "1.01,-0.250,0.927",
+        "prismFrame": "1.00,0.000,1.000",
+        "editorialFrame": "1.01,-1.000,1.000",
+        "grimoireFrame": "1.02,0.082,1.000",
+        "arcsFrame": "1.00,0.000,1.000",
+        "nocturneFrame": "1.01,-0.541,0.943"
       },
       "comments": "yes",
       "poll": {
