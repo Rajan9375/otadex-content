@@ -58,7 +58,17 @@
       "chapters": "h",
       "titleCreditStyle": "metadata_strip",
       "peekCreditStyle": "metadata_strip",
-      "peekCoverRow": "both"
+      "peekCoverRow": "both",
+      "titleMetaOrder": [
+        "format",
+        "arcs",
+        "author",
+        "studio",
+        "production",
+        "volumes",
+        "chapters"
+      ],
+      "titleMetaClickable": []
     }
   ],
   "news": [
