@@ -16,7 +16,9 @@
       "badgeColor": "",
       "author": "Tappei Nagatsuki",
       "productionCommittee": "Kadokawa",
-      "titleCreditStyle": "metadata_strip"
+      "titleCreditStyle": "metadata_strip",
+      "peekCreditStyle": "hairline_ledger",
+      "peekCoverRow": "both"
     }
   ],
   "news": [
