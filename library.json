@@ -41,32 +41,6 @@
         "production"
       ],
       "peekMetaClickable": []
-    },
-    {
-      "id": "rezero",
-      "title": "Rezero",
-      "type": "web_novel",
-      "show": "yes",
-      "description": "jj",
-      "cover": "",
-      "altNames": [],
-      "tagline": "dd",
-      "author": "H",
-      "studio": "h",
-      "productionCommittee": "h",
-      "volumes": "h",
-      "chapters": "h",
-      "titleCreditStyle": "metadata_strip",
-      "peekCreditStyle": "metadata_strip",
-      "peekCoverRow": "both",
-      "titleMetaOrder": [
-        "format",
-        "arcs",
-        "author",
-        "studio",
-        "production"
-      ],
-      "titleMetaClickable": []
     }
   ],
   "news": [
