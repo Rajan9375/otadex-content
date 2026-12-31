@@ -20,8 +20,8 @@
       "peekCreditStyle": "metadata_strip",
       "peekCoverRow": "both",
       "studio": "",
-      "peekMetaAlign": "center",
-      "peekMetaX": "24",
+      "peekMetaAlign": "spread",
+      "peekMetaX": "",
       "peekMetaY": "",
       "peekCardStack": "no",
       "peekCovers": []
