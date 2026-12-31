@@ -17,7 +17,7 @@
       "author": "Tappei Nagatsuki",
       "productionCommittee": "",
       "titleCreditStyle": "metadata_strip",
-      "peekCreditStyle": "metadata_strip",
+      "peekCreditStyle": "hairline_ledger",
       "peekCoverRow": "both"
     }
   ],
