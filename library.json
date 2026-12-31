@@ -29,7 +29,18 @@
       ],
       "titleMetaAlign": "spread",
       "titleMetaX": "",
-      "titleMetaY": ""
+      "titleMetaY": "",
+      "volumes": "",
+      "chapters": "",
+      "peekShowCoverCount": "no",
+      "peekMetaOrder": [
+        "format",
+        "arcs",
+        "author",
+        "studio",
+        "production"
+      ],
+      "peekMetaClickable": []
     }
   ],
   "news": [
