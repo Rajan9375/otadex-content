@@ -40,7 +40,15 @@
         "studio",
         "production"
       ],
-      "peekMetaClickable": []
+      "peekMetaClickable": [],
+      "titleMetaOrder": [
+        "format",
+        "arcs",
+        "author",
+        "studio",
+        "production"
+      ],
+      "titleMetaClickable": []
     }
   ],
   "news": [
