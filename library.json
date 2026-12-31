@@ -18,7 +18,13 @@
       "productionCommittee": "",
       "titleCreditStyle": "metadata_strip",
       "peekCreditStyle": "metadata_strip",
-      "peekCoverRow": "both"
+      "peekCoverRow": "both",
+      "studio": "",
+      "peekMetaAlign": "",
+      "peekMetaX": "8",
+      "peekMetaY": "",
+      "peekCardStack": "no",
+      "peekCovers": []
     }
   ],
   "news": [
