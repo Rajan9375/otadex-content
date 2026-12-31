@@ -48,7 +48,9 @@
         "studio",
         "production"
       ],
-      "titleMetaClickable": []
+      "titleMetaClickable": [
+        "author"
+      ]
     }
   ],
   "news": [
