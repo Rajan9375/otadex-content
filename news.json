@@ -1,27 +1,6 @@
 {
   "news": [
     {
-      "id": "news-1798761325551",
-      "title": "First Day",
-      "date": "1 Jan 2027",
-      "text": "",
-      "images": [],
-      "show": "yes",
-      "comments": "yes",
-      "quote": {
-        "kind": "arc",
-        "titleId": "rezero-wn",
-        "titleName": "Re:Zero",
-        "titleType": "web_novel",
-        "partName": "Arc 1",
-        "partSubtitle": "The Tumultuous First Day",
-        "excerpt": "well",
-        "cover": "headers/arc-1.jpg",
-        "color": "#6650C4"
-      },
-      "kindLabel": "New Arc"
-    },
-    {
       "id": "sample-poll",
       "show": "yes",
       "title": "Which button style do you like?",
