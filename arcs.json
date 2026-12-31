@@ -9,7 +9,7 @@
       "image": "cards/arc_card.jpg",
       "header": "headers/arc-1.jpg",
       "imageFrame": "1.00,-0.215,0.000",
-      "imageOpacity": "50",
+      "imageOpacity": "",
       "imageBlend": ""
     },
     {
