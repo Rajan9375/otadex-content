@@ -26,7 +26,10 @@
       "peekCardStack": "yes",
       "peekCovers": [
         "uploads/1798739097032.jpg"
-      ]
+      ],
+      "titleMetaAlign": "spread",
+      "titleMetaX": "",
+      "titleMetaY": ""
     }
   ],
   "news": [
