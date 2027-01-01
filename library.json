@@ -82,7 +82,8 @@
         "arcs",
         "author",
         "format",
-        "production"
+        "production",
+        "publisher"
       ],
       "coverOpacity": "",
       "coverBlend": "",
