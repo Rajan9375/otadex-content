@@ -22,7 +22,18 @@
       {
         "title": "Chapter 3",
         "show": "yes",
-        "file": "chapters/arc-1/chapter-3.txt"
+        "file": "chapters/arc-1/chapter-3.txt",
+        "notes": {
+          "-1275266861": {
+            "gloss": [
+              {
+                "word": "Major league",
+                "meaning": "Refers to high level baseball, bean ball means a ball intended to hit the opponent, a regulation ball is a hard ball.",
+                "mode": "word"
+              }
+            ]
+          }
+        }
       },
       {
         "title": "Chapter 4",
