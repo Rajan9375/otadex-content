@@ -121,6 +121,15 @@
       "color": "#E53935",
       "image": "",
       "header": ""
+    },
+    {
+      "name": "Volume 4",
+      "show": "yes",
+      "subtitle": "",
+      "about": "",
+      "color": "#1E88E5",
+      "image": "",
+      "header": ""
     }
   ]
 }
