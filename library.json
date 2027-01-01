@@ -67,7 +67,22 @@
       "peekCoverRow": "both",
       "coverFrame": "1.00,0.563,0.000",
       "author": "Tappei Nagatsuki",
-      "productionCommittee": "Kadokawa"
+      "productionCommittee": "Kadokawa",
+      "studio": "",
+      "volumes": "",
+      "chapters": "",
+      "titleMetaOrder": [
+        "format",
+        "arcs",
+        "author",
+        "production"
+      ],
+      "titleMetaClickable": [
+        "arcs",
+        "author",
+        "format",
+        "production"
+      ]
     }
   ],
   "news": [
