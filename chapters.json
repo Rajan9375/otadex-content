@@ -179,6 +179,12 @@
         "show": "yes",
         "file": "chapters/arc-1/ram-s-flirting-refusal.txt",
         "sideStory": "yes"
+      },
+      {
+        "title": "Rem Meets Subaru",
+        "show": "yes",
+        "file": "chapters/arc-1/rem-meets-subaru.txt",
+        "sideStory": "yes"
       }
     ],
     "Arc 2": [],
