@@ -242,7 +242,18 @@
         "title": "The Awkward Duo",
         "show": "yes",
         "file": "chapters/arc-1/the-awkward-duo.txt",
-        "sideStory": "yes"
+        "sideStory": "yes",
+        "credit": "Pandemonium Translations",
+        "creditImage": "",
+        "creditUrl": "",
+        "creditColor": "",
+        "creditStroke": "",
+        "creditStrokeWidth": "",
+        "creditFont": "",
+        "creditScale": "",
+        "creditX": "",
+        "creditY": "",
+        "creditSpans": ""
       }
     ],
     "Arc 2": [],
