@@ -225,7 +225,18 @@
         "title": "Rem Meets Subaru",
         "show": "yes",
         "file": "chapters/arc-1/rem-meets-subaru.txt",
-        "sideStory": "yes"
+        "sideStory": "yes",
+        "credit": "Pandemonium Translations",
+        "creditImage": "",
+        "creditUrl": "",
+        "creditColor": "",
+        "creditStroke": "",
+        "creditStrokeWidth": "",
+        "creditFont": "",
+        "creditScale": "",
+        "creditX": "",
+        "creditY": "",
+        "creditSpans": ""
       },
       {
         "title": "The Awkward Duo",
