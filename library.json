@@ -91,7 +91,17 @@
       "art": "",
       "characterDesign": "",
       "publisher": "Kadokawa",
-      "rightsHolder": ""
+      "rightsHolder": "",
+      "peekCardStack": "no",
+      "peekShowCoverCount": "yes",
+      "peekCovers": [],
+      "peekMetaOrder": [
+        "format",
+        "arcs",
+        "author",
+        "publisher"
+      ],
+      "peekMetaClickable": []
     }
   ],
   "news": [
