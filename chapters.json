@@ -167,6 +167,12 @@
         "show": "yes",
         "file": "chapters/arc-1/emilia-s-capital-touring-chronicle.txt",
         "sideStory": "yes"
+      },
+      {
+        "title": "Felt’s Job",
+        "show": "yes",
+        "file": "chapters/arc-1/felt-s-job.txt",
+        "sideStory": "yes"
       }
     ],
     "Arc 2": [],
