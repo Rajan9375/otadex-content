@@ -173,6 +173,12 @@
         "show": "yes",
         "file": "chapters/arc-1/felt-s-job.txt",
         "sideStory": "yes"
+      },
+      {
+        "title": "Ram’s Flirting Refusal",
+        "show": "yes",
+        "file": "chapters/arc-1/ram-s-flirting-refusal.txt",
+        "sideStory": "yes"
       }
     ],
     "Arc 2": [],
