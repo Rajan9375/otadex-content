@@ -10,7 +10,18 @@
       "header": "headers/arc-1.jpg",
       "imageFrame": "1.00,-0.215,0.000",
       "imageOpacity": "",
-      "imageBlend": ""
+      "imageBlend": "",
+      "credit": "Witch Cult Translations",
+      "creditImage": "",
+      "creditUrl": "",
+      "creditColor": "",
+      "creditStroke": "",
+      "creditStrokeWidth": "",
+      "creditFont": "",
+      "creditScale": "",
+      "creditX": "",
+      "creditY": "",
+      "creditSpans": ""
     },
     {
       "name": "Arc 2",
