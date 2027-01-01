@@ -101,7 +101,8 @@
         "author",
         "publisher"
       ],
-      "peekMetaClickable": []
+      "peekMetaClickable": [],
+      "volumeLayout": "shelf2"
     }
   ],
   "news": [
