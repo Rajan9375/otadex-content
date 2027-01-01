@@ -185,6 +185,12 @@
         "show": "yes",
         "file": "chapters/arc-1/rem-meets-subaru.txt",
         "sideStory": "yes"
+      },
+      {
+        "title": "The Awkward Duo",
+        "show": "yes",
+        "file": "chapters/arc-1/the-awkward-duo.txt",
+        "sideStory": "yes"
       }
     ],
     "Arc 2": [],
