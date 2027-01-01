@@ -123,6 +123,12 @@
         "title": "Interlude",
         "show": "yes",
         "file": "chapters/arc-1/interlude.txt"
+      },
+      {
+        "title": "Emilia's Capital Touring Chronicle",
+        "show": "yes",
+        "file": "chapters/arc-1/emilia-s-capital-touring-chronicle.txt",
+        "sideStory": "yes"
       }
     ],
     "Arc 2": [],
