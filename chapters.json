@@ -5,9 +5,17 @@
         "title": "Prologue",
         "show": "yes",
         "file": "chapters/arc-1/prologue.txt",
-        "credit": "Witch Cult Translations",
+        "credit": "Pandemonium Translations",
         "creditColor": "",
-        "creditStroke": ""
+        "creditStroke": "",
+        "creditImage": "",
+        "creditUrl": "",
+        "creditStrokeWidth": "",
+        "creditFont": "",
+        "creditScale": "",
+        "creditX": "",
+        "creditY": "",
+        "creditSpans": ""
       },
       {
         "title": "Chapter 1",
