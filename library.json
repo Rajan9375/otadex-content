@@ -53,6 +53,21 @@
         "author",
         "format"
       ]
+    },
+    {
+      "id": "re-zero",
+      "title": "Re:Zero",
+      "type": "manga",
+      "show": "yes",
+      "description": "Subaru is pulled into another world, where dying sends him back in time.",
+      "cover": "uploads/1798796031495.jpg",
+      "altNames": [],
+      "titleCreditStyle": "metadata_strip",
+      "peekCreditStyle": "metadata_strip",
+      "peekCoverRow": "both",
+      "coverFrame": "1.00,0.563,0.000",
+      "author": "Tappei Nagatsuki",
+      "productionCommittee": "Kadokawa"
     }
   ],
   "news": [
