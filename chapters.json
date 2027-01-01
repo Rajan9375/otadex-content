@@ -35,11 +35,12 @@
         "file": "chapters/arc-1/chapter-5.txt",
         "notes": {
           "-781942795": {
-            "gloss": [
+            "notes": [
               {
-                "word": "Masochist",
-                "meaning": "I don’t know about this ‘em’ or whatever, but it’s clear to me that you’re talking compleeete nonsense.",
-                "mode": "button"
+                "label": "M",
+                "explanation": "I don’t know about this ‘em’ or whatever, but it’s clear to me that you’re talking compleeete nonsense.",
+                "mode": "both",
+                "phrase": "M"
               }
             ]
           }
