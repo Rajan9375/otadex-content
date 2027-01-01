@@ -138,12 +138,7 @@
       {
         "title": "Chapter 22",
         "show": "yes",
-        "file": "chapters/arc-1/chapter-22.txt",
-        "notes": {
-          "480018347": {
-            "sceneBreak": "※ ※ ※"
-          }
-        }
+        "file": "chapters/arc-1/chapter-22.txt"
       },
       {
         "title": "Interlude",
