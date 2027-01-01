@@ -174,7 +174,18 @@
         "title": "Emilia's Capital Touring Chronicle",
         "show": "yes",
         "file": "chapters/arc-1/emilia-s-capital-touring-chronicle.txt",
-        "sideStory": "yes"
+        "sideStory": "yes",
+        "credit": "Pandemonium Translations",
+        "creditImage": "",
+        "creditUrl": "",
+        "creditColor": "",
+        "creditStroke": "",
+        "creditStrokeWidth": "",
+        "creditFont": "",
+        "creditScale": "",
+        "creditX": "",
+        "creditY": "",
+        "creditSpans": ""
       },
       {
         "title": "Felt’s Job",
