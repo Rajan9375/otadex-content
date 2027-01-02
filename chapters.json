@@ -162,8 +162,10 @@
           "68406985": {
             "sceneBreak": "※ ※ ※",
             "sceneBreakStyle": "kome",
-            "sceneBreakCount": 4,
-            "sceneBreakScale": 87
+            "sceneBreakCount": 5,
+            "sceneBreakScale": 111,
+            "sceneBreakFade": 44,
+            "sceneBreakEdge": true
           }
         }
       },
