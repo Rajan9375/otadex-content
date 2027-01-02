@@ -161,7 +161,8 @@
         "notes": {
           "68406985": {
             "sceneBreak": "※ ※ ※",
-            "sceneBreakStyle": "kome"
+            "sceneBreakStyle": "kome",
+            "sceneBreakCount": 5
           }
         }
       },
