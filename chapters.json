@@ -159,12 +159,11 @@
         "show": "yes",
         "file": "chapters/arc-1/chapter-22.txt",
         "notes": {
-          "68406985": {
+          "-15546928": {
             "sceneBreak": "※ ※ ※",
             "sceneBreakStyle": "kome",
             "sceneBreakCount": 5,
             "sceneBreakScale": 111,
-            "sceneBreakFade": 70,
             "sceneBreakEdge": true
           }
         }
